@@ -1,0 +1,15 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "Hatchbox PLA"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA @Creality",
+    "name": "Hatchbox PLA",
+    "nozzle_temperature_initial_layer": [
+        "190"
+    ],
+    "version": "2.0.0.2"
+}

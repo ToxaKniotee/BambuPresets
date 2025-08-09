@@ -1,0 +1,68 @@
+{
+    "accel_to_decel_enable": "1",
+    "bottom_shell_layers": "2",
+    "bottom_surface_pattern": "zig-zag",
+    "from": "User",
+    "inherits": "0.20mm Standard @Creality Ender5",
+    "initial_layer_print_height": "0.3",
+    "initial_layer_speed": [
+        "30"
+    ],
+    "inner_wall_speed": [
+        "80"
+    ],
+    "internal_solid_infill_speed": [
+        "100"
+    ],
+    "layer_height": "0.3",
+    "name": "Fast Preset",
+    "outer_wall_acceleration": [
+        "1500"
+    ],
+    "outer_wall_speed": [
+        "100"
+    ],
+    "overhang_2_4_speed": [
+        "40"
+    ],
+    "overhang_3_4_speed": [
+        "30"
+    ],
+    "overhang_4_4_speed": [
+        "20"
+    ],
+    "overhang_totally_speed": [
+        "15"
+    ],
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "Fast Preset",
+    "scarf_angle_threshold": "170",
+    "seam_position": "nearest",
+    "seam_slope_steps": "5",
+    "skirt_height": "1",
+    "skirt_loops": "1",
+    "small_perimeter_threshold": [
+        "10"
+    ],
+    "sparse_infill_anchor": "300%",
+    "sparse_infill_pattern": "lightning",
+    "sparse_infill_speed": [
+        "120"
+    ],
+    "top_shell_layers": "3",
+    "top_shell_thickness": "0",
+    "top_surface_line_width": "0.5",
+    "top_surface_pattern": "zig-zag",
+    "top_surface_speed": [
+        "60"
+    ],
+    "travel_speed": [
+        "200"
+    ],
+    "version": "2.0.0.2"
+}

@@ -1,0 +1,69 @@
+# BambuStudio .gitignore
+
+# System files (built-in profiles, resources, vendor presets)
+system/
+printers/
+hms/
+
+# Network and sensitive data
+BambuNetworkEngine.conf
+network/
+cloud/
+
+# Cache and temporary files
+cache/
+temp/
+*.tmp
+*.log
+logs/
+log/
+
+# Lock files
+*.lock
+
+# Model files and projects (usually too large)
+*.3mf
+*.stl
+*.obj
+projects/
+
+# Thumbnails and preview images
+thumbnails/
+previews/
+
+# Large binary files
+*.bin
+*.exe
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Recent files and session data
+recent_files.conf
+session.conf
+user.conf
+
+# UI state and hints
+user/hints.cereal
+user/*/hints.cereal
+
+# Plugin data (if not needed)
+plugins/
+logs/
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Include important config files (your customizations)
+!user/default/machine/
+!user/default/filament/
+!user/default/process/
+!user/*/machine/
+!user/*/filament/
+!user/*/process/
+!BambuStudio.conf

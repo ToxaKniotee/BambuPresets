@@ -1,0 +1,23 @@
+{
+    "bed_custom_model": "/Applications/BambuStudio.app/Contents/Resources/profiles/Creality/creality_ender5_buildplate_model.stl",
+    "extruder_type": [
+        "Bowden"
+    ],
+    "from": "User",
+    "gcode_flavor": "klipper",
+    "inherits": "Creality Ender-5 0.4 nozzle",
+    "name": "Ender 5 Pro",
+    "print_host": "192.168.0.195",
+    "printer_extruder_id": [
+        "1"
+    ],
+    "printer_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "printer_settings_id": "Ender 5 Pro",
+    "printhost_apikey": "gEoo3b-OMFXRutNYASV3gqo1fjDu8OHlvOig7h_dw-U",
+    "version": "1.10.0.1",
+    "z_hop": [
+        "0.5"
+    ]
+}
